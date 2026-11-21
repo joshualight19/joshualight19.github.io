@@ -58,7 +58,9 @@ button.btn{font-family:inherit;cursor:pointer}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .tag{background:var(--tag);color:var(--c1);padding:4px 12px;border-radius:99px;font-size:.76rem;border:1px solid color-mix(in srgb,var(--c1) 25%,transparent)}
 .feature{border-left:4px solid var(--c1)}
+.stack>.card{margin-bottom:18px}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.g+.card,.card+.g{margin-top:18px}
 .nobel{position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--gold) 45%,transparent);background:linear-gradient(135deg,color-mix(in srgb,var(--gold) 14%,var(--card)),var(--card));margin-bottom:18px}
 .nobel::after{content:"";position:absolute;width:260px;height:260px;right:-80px;top:-80px;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 45%,transparent),transparent 70%)}
 .nobel h3{font-size:clamp(1.4rem,3.5vw,2rem);color:var(--gold);margin-bottom:10px;position:relative}
@@ -70,20 +72,27 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.blob,.grad,.dot,.cur{animation:none}.js .rv{opacity:1;transform:none}}
+.card{position:relative}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c1) 16%,transparent),transparent 70%)}
+.card:hover::before{opacity:1}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--c1),var(--c2),var(--gold))}
+.links a.act{color:var(--c1)}
 </style>
 </head>
 <body>
+<div id="bar"></div><canvas id="stars"></canvas>
 <div class="bg"><div class="grid-bg"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 
 <nav><div class="in"><a class="logo mono" href="#top">&lt;<b>J.A.</b> /&gt;</a>
-<div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#nobel">Nobel Dream</a><a href="#contact">Contact</a></div></div></nav>
+<div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#activities">Activities</a><a href="#nobel">Nobel Dream</a><a href="#contact">Contact</a></div></div></nav>
 
 <main class="wrap" id="top">
 <header class="hero">
 <div class="pill mono"><span class="dot"></span>Regis University · Denver, CO</div>
 <h1><span class="grad">Joshua<br>Akerele</span></h1>
 <div class="role mono">I build <b id="typed"></b><span class="cur"></span></div>
-<p class="lead">Engineering Physics, Mathematics and Computer Science student turning physics into working hardware and software, from a NASA-supported balloon payload to DC and AC circuit simulation and analysis.</p>
+<p class="lead">Engineering Physics, Mathematics and Computer Science student turning physics into working hardware and software, from a NASA-supported balloon payload to a nurse-alert system and circuit simulation. Research interests: astrophysics (black holes, dark matter) and quantum physics.</p>
 <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#nobel">My big goal</a><a class="btn" href="#contact">Contact me</a></div>
 <div class="stats">
 <div class="card stat"><b>4.00</b><small>Cumulative GPA</small></div>
@@ -95,6 +104,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 
 <section id="research">
 <h2 class="rv"><i class="mono">01</i>Research Experience</h2><p class="sub rv">Hands-on hardware and software work at the edge of space.</p>
+<div class="stack">
 <div class="card feature rv">
 <h3>NASA Space Grant Undergraduate Researcher</h3>
 <div class="meta mono">Fall 2025 – Present</div>
@@ -106,10 +116,32 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 </ul>
 <div class="tags mono"><span class="tag">C++</span><span class="tag">Teensy 4.1</span><span class="tag">Arduino</span><span class="tag">Sensor Integration</span></div>
 </div>
+<div class="card feature rv">
+<h3>Research Presentation: Motion on a Hyperbolic Plane</h3>
+<div class="meta mono">Regis University · Spring 2026</div>
+<ul>
+<li>Presented an analysis of motion on a hyperbolic plane, a curved, non-Euclidean geometry, at Regis University.</li>
+<li>Used MATLAB to model the motion and explain it visually.</li>
+</ul>
+<div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Hyperbolic Geometry</span><span class="tag">Mathematical Modeling</span></div>
+</div>
+</div>
 </section>
 
 <section id="projects">
-<h2 class="rv"><i class="mono">02</i>Projects</h2><p class="sub rv">Software, simulation and analysis.</p>
+<h2 class="rv"><i class="mono">02</i>Projects</h2><p class="sub rv">Hardware, software, simulation and analysis.</p>
+<div class="card feature rv">
+<h3>Patient Alert Lap Desk &amp; Nurse Alert System</h3>
+<div class="meta mono">2026 – Present · nearing completion</div>
+<p>A low-cost patient call system for under-resourced care settings. A patient presses a button on a lap desk, and the alert shows up on nurse tablets and phones, without sounding an alarm in the patient's room.</p>
+<ul>
+<li>Lap-desk unit with push buttons and red, yellow and blue status LEDs, run by an ESP32 microcontroller over Wi-Fi.</li>
+<li>Python server and installable web app deliver each press to nurse screens with an alarm and an Acknowledge button.</li>
+<li>The desk polls the server every few seconds and turns blue once a nurse acknowledges.</li>
+<li>Tested on laptop, iPhone and Android. The server is designed to run on a Raspberry Pi Zero 2 W with its own Wi-Fi network, so no internet or hospital IT system is needed.</li>
+</ul>
+<div class="tags mono"><span class="tag">ESP32</span><span class="tag">Python</span><span class="tag">Web App</span><span class="tag">Wi-Fi</span><span class="tag">LEDs &amp; Switches</span><span class="tag">Raspberry Pi (planned)</span></div>
+</div>
 <div class="g">
 <div class="card rv"><h3>DC &amp; AC Circuit Simulation</h3><div class="meta mono">2025 – Present</div><p>Simulations of DC and AC circuits, including RLC circuits with integrated loads and diode circuits. Analyzed voltage, current, phase shift and impedance to validate designs against theory.</p><div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Diodes</span></div></div>
 <div class="card rv"><h3>The Catenaccio Engine</h3><div class="meta mono">2025 – Present</div><p>Streamlit dashboard that simulates, ranks and evaluates defender stats for eFootball, mathematically modeling tactical mechanics from game data like hitboxes and limb dimensions.</p><div class="tags mono"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Data Modeling</span></div></div>
@@ -121,23 +153,33 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 <div class="g">
 <div class="card rv"><h3>Languages</h3><div class="tags mono"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span></div></div>
 <div class="card rv"><h3>Software</h3><div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">LTspice</span><span class="tag">Git</span><span class="tag">Flask</span><span class="tag">Streamlit</span><span class="tag">Database Design</span><span class="tag">Inventor</span><span class="tag">Fusion</span></div></div>
-<div class="card rv"><h3>Hardware</h3><div class="tags mono"><span class="tag">Precision Soldering</span><span class="tag">Oscilloscope</span><span class="tag">Function Generator</span><span class="tag">Circuit Wiring</span><span class="tag">Teensy 4.1</span><span class="tag">Arduino</span><span class="tag">Diagnostics</span></div></div>
+<div class="card rv"><h3>Hardware</h3><div class="tags mono"><span class="tag">Precision Soldering</span><span class="tag">Oscilloscope</span><span class="tag">Function Generator</span><span class="tag">Circuit Wiring</span><span class="tag">Teensy 4.1</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Diagnostics</span></div></div>
 </div>
 </section>
 
 <section id="honors">
-<h2 class="rv"><i class="mono">04</i>Education & Honors</h2><p class="sub rv">B.S. Engineering Physics, Mathematics and Computer Science · Regis University · Expected May 2029 · 4.00 GPA</p>
+<h2 class="rv"><i class="mono">04</i>Education &amp; Honors</h2><p class="sub rv">B.S. Engineering Physics, Mathematics and Computer Science · Regis University · Expected May 2029 · 4.00 GPA</p>
 <div class="g">
 <div class="card rv"><h3>Emerging Scholar Award</h3><p>Regis University recognition for a 4.00 GPA and exceptional potential across several STEM disciplines.</p></div>
 <div class="card rv"><h3>Top 0.1% Nationwide</h3><p>Scored 339 out of 400 on UTME 2023, ranking in the top 0.1% of over 1.5 million candidates, with a perfect score in Mathematics.</p></div>
+<div class="card rv"><h3>Putnam Competition</h3><p>Participated in the Putnam Mathematical Competition in 2025 and competing again in 2026.</p></div>
+<div class="card rv"><h3>SCUDEM 2026</h3><p>Participated in the SCUDEM math modeling challenge in 2026.</p></div>
 <div class="card rv"><h3>APSO Math Competition Winner</h3><p>First place in a regional mathematics tournament, 2018.</p></div>
-<div class="card rv"><h3>HSE Levels 1, 2 & 3</h3><p>IASP & Deeprimex Consulting, Dec 2024. Job hazard analysis, lockout/tagout, confined spaces, emergency response.</p></div>
+<div class="card rv"><h3>HSE Levels 1, 2 &amp; 3</h3><p>IASP &amp; Deeprimex Consulting, Dec 2024. Job hazard analysis, lockout/tagout, confined spaces, emergency response.</p></div>
 </div>
-<p class="meta rv" style="margin-top:18px">Coursework: Programming, Data Structures, Multivariable Calculus, Linear Algebra, Electricity & Magnetism, AC Circuits, Hyperbolic Geometry.</p>
+<p class="meta rv" style="margin-top:18px">Coursework: Programming, Data Structures, Multivariable Calculus, Linear Algebra, Electricity &amp; Magnetism, AC Circuits, Hyperbolic Geometry.</p>
+</section>
+
+<section id="activities">
+<h2 class="rv"><i class="mono">05</i>Clubs &amp; Activities</h2><p class="sub rv">Teamwork, competition and life outside the lab.</p>
+<div class="g">
+<div class="card rv"><h3>Regis Cybersecurity Club</h3><div class="meta mono">2025 – Present</div><p>Member of the club, competing in the Rocky Mountain Collegiate Cyber Defense Competition (RMCCDC).</p></div>
+<div class="card rv"><h3>Regis Soccer Club</h3><div class="meta mono">2025 – Present</div><p>Left winger on the club team.</p></div>
+</div>
 </section>
 
 <section id="nobel">
-<h2 class="rv"><i class="mono">05</i>The Big Dream</h2><p class="sub rv">Where all of this is pointing.</p>
+<h2 class="rv"><i class="mono">06</i>The Big Dream</h2><p class="sub rv">Where all of this is pointing.</p>
 <div class="card nobel rv">
 <h3>🏆 Nobel Prize in Physics</h3>
 <p>My long-term aspiration is to win the Nobel Prize in Physics, by making a discovery that changes how humanity understands the natural world. Every sensor I solder, every simulation I run and every proof I work through is practice toward that goal.</p>
@@ -145,7 +187,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 </div>
 <div class="g">
 <div class="card rv"><h3>Millennium Prize</h3><p>Contribute a proof to one of the Millennium Prize Problems and add something lasting to mathematics.</p></div>
-<div class="card rv"><h3>Software Engineer & Physicist</h3><p>Build robust software while exploring the fundamental laws of the universe through theory, modeling and experiment.</p></div>
+<div class="card rv"><h3>Software Engineer &amp; Physicist</h3><p>Build robust software while exploring the fundamental laws of the universe through theory, modeling and experiment.</p></div>
 <div class="card rv"><h3>Tools for a Better World</h3><p>Combine physics, math and computing to build technology that helps people and solves global challenges.</p></div>
 </div>
 </section>
@@ -171,7 +213,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 }catch(e){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})}
 setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})},2500);
-var words=['space hardware.','signal-processing software.','physics simulations.','tools for a better world.'],w=0,c=0,d=false,t=document.getElementById('typed');
+var words=['space hardware.','signal-processing software.','physics simulations.','tools for patient care.','tools for a better world.'],w=0,c=0,d=false,t=document.getElementById('typed');
 function tick(){var s=words[w];c+=d?-1:1;t.textContent=s.slice(0,c);var dl=d?35:75;
 if(!d&&c===s.length){d=true;dl=1500}else if(d&&c===0){d=false;w=(w+1)%words.length;dl=300}
 setTimeout(tick,dl)}
@@ -180,6 +222,15 @@ document.getElementById('copy').addEventListener('click',function(){var b=this,a
 function ok(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy my email'},2000)}
 function sel(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl/Cmd+C';}catch(e){}}
 try{navigator.clipboard.writeText(m).then(ok,sel)}catch(e){sel()}});
+
+(function(){var cv=document.getElementById('stars'),x=cv.getContext('2d'),S=[],W,H,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,dk=!matchMedia('(prefers-color-scheme:light)').matches;
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;S=[];for(var i=0;i<Math.min(140,W*H/9000);i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+.3,p:Math.random()*6.28,s:Math.random()*.02+.005})}
+function dr(){x.clearRect(0,0,W,H);S.forEach(function(s){s.p+=s.s;var a=(.35+.65*Math.abs(Math.sin(s.p)))*(dk?.8:.25);x.fillStyle=dk?'rgba(220,235,255,'+a+')':'rgba(15,23,42,'+a+')';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});if(!rm)requestAnimationFrame(dr)}
+rs();dr();addEventListener('resize',rs);
+var bar=document.getElementById('bar');addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
+document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.card');if(c){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
+try{var ls=document.querySelectorAll('.links a'),no=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section').forEach(function(s){no.observe(s)})}catch(e){}
+})();
 </script>
 </body>
 </html>
