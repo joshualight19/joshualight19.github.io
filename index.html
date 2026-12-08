@@ -3,7 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Joshua Akerele | Portfolio</title>
+<title>Joshua Akerele | Physics · Math · Code</title>
+<meta name="description" content="Joshua Akerele: Engineering Physics, Mathematics and Computer Science student at Regis University. NASA Space Grant researcher, builder of the Patient Alert Lap Desk, chasing the big questions in physics.">
+<meta property="og:title" content="Joshua Akerele | Physics · Math · Code">
+<meta property="og:description" content="NASA Space Grant researcher, hardware builder, and a 4.00 student with a Nobel-sized goal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050814'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%2300f2fe'%3EJA%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#050814;--card:rgba(20,28,52,.55);--text:#e8edf8;--muted:#9aa7c2;--line:rgba(255,255,255,.09);--c1:#00f2fe;--c2:#7c5cff;--gold:#fbbf24;--tag:rgba(0,242,254,.1);--nav:rgba(5,8,20,.75);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -23,7 +27,7 @@ a{color:var(--c1);text-decoration:none}
 .grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 70%)}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .in{max-width:1000px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.logo{font-weight:800;color:var(--text)}.logo b{color:var(--c1)}
+.logo{font-weight:800;color:var(--text);white-space:nowrap}.logo b{color:var(--c1)}
 .links{display:flex;gap:20px;font-size:.88rem;overflow-x:auto}
 .links a{color:var(--muted);white-space:nowrap;transition:color .2s}.links a:hover{color:var(--c1)}
 .wrap{max-width:1000px;margin:auto;padding:0 22px}
@@ -78,6 +82,77 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 #stars{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--c1),var(--c2),var(--gold))}
 .links a.act{color:var(--c1)}
+
+
+/* ---- story ---- */
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:stretch}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.two>*{min-width:0}
+.big{font-size:clamp(1.15rem,2.4vw,1.35rem);color:var(--text);line-height:1.55;margin:0}
+.big em{font-style:normal;color:var(--c1)}
+.code{font-size:.88rem;line-height:1.75;white-space:pre;overflow-x:auto;margin:0;color:var(--muted)}
+.code .k{color:var(--c2)}.code .s{color:var(--gold)}.code .p{color:var(--c1)}.code .c{opacity:.6}
+.dots{display:flex;gap:7px;margin-bottom:14px}.dots i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.dots i:nth-child(2){background:#febc2e}.dots i:nth-child(3){background:#28c840}
+.lens{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:18px}
+.lens .card b{font-size:2rem;display:block;line-height:1;margin-bottom:10px}
+.lens h3{margin:0 0 4px}
+/* ---- journey ---- */
+.tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.tl .item{position:relative;margin-bottom:22px}
+.tl .item::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--c1);box-shadow:0 0 12px color-mix(in srgb,var(--c1) 60%,transparent)}
+.tl .item.gold::before{border-color:var(--gold);box-shadow:0 0 12px color-mix(in srgb,var(--gold) 60%,transparent)}
+.tl .yr{font-size:.8rem;color:var(--c1)}.tl .gold .yr{color:var(--gold)}
+.tl h3{margin:2px 0 2px;font-size:1.05rem}
+.tl p{margin:0;color:var(--muted);font-size:.92rem}
+/* ---- theme toggle ---- */
+.tg{line-height:1;font-size:1.1rem;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;width:36px;height:36px;cursor:pointer;flex:none}
+.tg:hover{border-color:var(--c1)}
+.right{display:flex;align-items:center;gap:16px;min-width:0}
+/* ---- Flagship build ---- */
+.flag{border-color:color-mix(in srgb,var(--c1) 35%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--c1) 8%,var(--card)),var(--card) 45%,color-mix(in srgb,var(--c2) 10%,var(--card)))}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:99px;font-size:.75rem;font-weight:700;background:color-mix(in srgb,#22c55e 15%,transparent);color:#22c55e;border:1px solid color-mix(in srgb,#22c55e 40%,transparent)}
+.kicker{color:var(--gold);font-weight:700;font-size:1.05rem;margin:2px 0 6px}
+.fstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:22px 0 6px}
+.fstats div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:color-mix(in srgb,var(--bg) 40%,transparent)}
+.fstats b{display:block;font-size:1.6rem;font-weight:900;background:linear-gradient(100deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2}
+.fstats small{color:var(--muted);font-size:.8rem}
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+@media (max-width:720px){.sim{grid-template-columns:1fr}}
+.sim>*{min-width:0}
+@media (max-width:480px){.pb i{width:32px;height:32px}.bgrid{gap:4px}.pb{font-size:.68rem}.desk{padding:14px 10px}.flag{padding:18px}}
+.panel{border:1px solid var(--line);border-radius:16px;padding:18px;background:color-mix(in srgb,var(--bg) 55%,transparent)}
+.panel h4{margin:0 0 12px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.desk{background:#11151d;border:2px solid #2a3142;border-radius:14px;padding:18px 16px 16px;box-shadow:inset 0 0 30px rgba(0,0,0,.5)}
+.ledrow{display:flex;gap:16px;justify-content:center;margin-bottom:16px}
+.led{width:22px;height:22px;border-radius:50%;background:#2b3240;border:1px solid #3c4557;transition:all .25s}
+.led.r.on{background:#ff4d55;box-shadow:0 0 16px #ff4d55,0 0 34px #ff4d5599}
+.led.y.on{background:#ffc928;box-shadow:0 0 16px #ffc928,0 0 34px #ffc92899}
+.led.b.on{background:#3d8bff;box-shadow:0 0 16px #3d8bff,0 0 34px #3d8bff99}
+.led.blink{animation:blink .6s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pb{font:inherit;font-size:.72rem;color:#c9d2e3;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px}
+.pb i{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2f4f8,#9aa3b2 60%,#6b7385);border:3px solid #545c6c;box-shadow:0 3px 0 #2a2f3a;transition:transform .08s,box-shadow .08s}
+.pb:active i,.pb.press i{transform:translateY(3px);box-shadow:0 0 0 #2a2f3a}
+.pb:focus-visible{outline:2px solid var(--c1);border-radius:8px}
+.screen{background:#0b1020;border:1px solid #232b44;border-radius:12px;padding:12px;min-height:178px;display:flex;flex-direction:column;gap:10px}
+.sbar{display:flex;justify-content:space-between;font-size:.72rem;color:#8b97b5}
+.conn{color:#22c55e}
+.alert{border-radius:10px;padding:10px 12px;background:#141b31;border-left:4px solid #3d8bff;color:#e8edf8;font-size:.85rem;animation:pop .35s ease}
+.alert.urg{border-left-color:#ff4d55;animation:pop .35s ease,urg 1s ease-in-out infinite}
+@keyframes pop{from{transform:scale(.94);opacity:0}}
+@keyframes urg{50%{box-shadow:0 0 0 2px #ff4d5588}}
+.alert b{display:block;font-size:.95rem}
+.alert small{color:#8b97b5}
+.acts{display:flex;gap:8px;margin-top:8px}
+.acts button{font:inherit;font-size:.75rem;font-weight:700;padding:6px 12px;border-radius:8px;border:0;cursor:pointer}
+.ack{background:#22c55e;color:#04210f}.done{background:#2b3553;color:#e8edf8}
+.acts button:disabled{opacity:.35;cursor:not-allowed}
+.empty{color:#8b97b5;font-size:.85rem;margin:auto;text-align:center}
+.hint{font-size:.78rem;color:var(--muted);margin-top:10px;text-align:center}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.story div{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.88rem;color:var(--muted)}
+.story b{color:var(--text);display:block;margin-bottom:2px}
 </style>
 </head>
 <body>
@@ -85,25 +160,47 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 <div class="bg"><div class="grid-bg"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 
 <nav><div class="in"><a class="logo mono" href="#top">&lt;<b>J.A.</b> /&gt;</a>
-<div class="links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#activities">Activities</a><a href="#nobel">Nobel Dream</a><a href="#contact">Contact</a></div></div></nav>
+<div class="right"><div class="links"><a href="#story">Story</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#honors">Honors</a><a href="#journey">Journey</a><a href="#nobel">Big Dream</a><a href="#contact">Contact</a></div><button class="tg" id="tg" type="button" aria-label="Switch light or dark theme">☀</button></div></div></nav>
 
 <main class="wrap" id="top">
 <header class="hero">
-<div class="pill mono"><span class="dot"></span>Regis University · Denver, CO</div>
+<div class="pill mono"><span class="dot"></span>Regis University · Denver, CO · Just finished: Patient Alert Lap Desk</div>
 <h1><span class="grad">Joshua<br>Akerele</span></h1>
 <div class="role mono">I build <b id="typed"></b><span class="cur"></span></div>
-<p class="lead">Engineering Physics, Mathematics and Computer Science student turning physics into working hardware and software, from a NASA-supported balloon payload to a nurse-alert system and circuit simulation. Research interests: astrophysics (black holes, dark matter) and quantum physics.</p>
+<p class="lead">I study three things at once (Engineering Physics, Mathematics and Computer Science) because the best ideas live where they meet. I’ve built sensor payloads for NASA Space Grant, built and tested a nurse-call desk designed for hospitals that don’t have call buttons, and I’m chasing the big questions: black holes, dark matter and quantum physics.</p>
 <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#nobel">My big goal</a><a class="btn" href="#contact">Contact me</a></div>
 <div class="stats">
 <div class="card stat"><b>4.00</b><small>Cumulative GPA</small></div>
 <div class="card stat"><b>NASA</b><small>Space Grant researcher</small></div>
 <div class="card stat"><b>3 in 1</b><small>Engineering Physics. Maths. Computer Science.</small></div>
+<div class="card stat"><b>Top 0.1%</b><small>of 1.5M+ national exam candidates</small></div>
 <div class="card stat"><b>2029</b><small>Expected graduation</small></div>
 </div>
 </header>
 
+<section id="story">
+<h2 class="rv"><i class="mono">01</i>Who I Am</h2><p class="sub rv">One brain, three lenses.</p>
+<div class="two">
+<div class="card rv"><p class="big">I don’t like ideas that stay on paper. If I can <em>derive</em> it, I want to <em>simulate</em> it. If I can simulate it, I want to <em>build</em> it, and if I can build it, I want it to <em>help someone</em>.</p>
+<p>That’s why my week can go from a Putnam problem set to soldering a balloon payload to debugging a Wi-Fi network at midnight so a patient can call a nurse. Then I’m on the soccer pitch as a left winger.</p></div>
+<div class="card rv"><div class="dots"><i></i><i></i><i></i></div>
+<pre class="code mono"><span class="k">const</span> joshua = {
+  <span class="p">studies</span>: [<span class="s">"physics"</span>, <span class="s">"math"</span>, <span class="s">"cs"</span>],
+  <span class="p">builds_with</span>: [<span class="s">"C++"</span>, <span class="s">"Python"</span>, <span class="s">"Java"</span>, <span class="s">"solder"</span>],
+  <span class="p">gpa</span>: <span class="s">4.00</span>,
+  <span class="p">position</span>: <span class="s">"left wing"</span>,
+  <span class="p">next_stop</span>: <span class="s">"Stockholm"</span>, <span class="c">// 🏆</span>
+};</pre></div>
+</div>
+<div class="lens">
+<div class="card rv"><b>⚛️</b><h3>Physics</h3><p>Why does it work? From sound waves in the upper atmosphere to the voltage on a battery.</p></div>
+<div class="card rv"><b>∑</b><h3>Mathematics</h3><p>Prove it. Hyperbolic geometry, Putnam problems and models that hold up.</p></div>
+<div class="card rv"><b>&lt;/&gt;</b><h3>Code</h3><p>Make it real. Flight software, servers, dashboards and web apps people actually use.</p></div>
+</div>
+</section>
+
 <section id="research">
-<h2 class="rv"><i class="mono">01</i>Research Experience</h2><p class="sub rv">Hands-on hardware and software work at the edge of space.</p>
+<h2 class="rv"><i class="mono">02</i>Research Experience</h2><p class="sub rv">Hardware and code built to survive the edge of space.</p>
 <div class="stack">
 <div class="card feature rv">
 <h3>NASA Space Grant Undergraduate Researcher</h3>
@@ -129,40 +226,79 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 </section>
 
 <section id="projects">
-<h2 class="rv"><i class="mono">02</i>Projects</h2><p class="sub rv">Hardware, software, simulation and analysis.</p>
-<div class="card feature rv">
-<h3>Patient Alert Lap Desk &amp; Nurse Alert System</h3>
-<div class="meta mono">2026 – Present · nearing completion</div>
-<p>A low-cost patient call system for under-resourced care settings. A patient presses a button on a lap desk, and the alert shows up on nurse tablets and phones, without sounding an alarm in the patient's room.</p>
-<ul>
-<li>Lap-desk unit with push buttons and red, yellow and blue status LEDs, run by an ESP32 microcontroller over Wi-Fi.</li>
-<li>Python server and installable web app deliver each press to nurse screens with an alarm and an Acknowledge button.</li>
-<li>The desk polls the server every few seconds and turns blue once a nurse acknowledges.</li>
-<li>Tested on laptop, iPhone and Android. The server is designed to run on a Raspberry Pi Zero 2 W with its own Wi-Fi network, so no internet or hospital IT system is needed.</li>
+<h2 class="rv"><i class="mono">03</i>Projects</h2><p class="sub rv">Things I built, wired, coded and tested. Start with the one you can play with.</p>
+<div class="card feature flag rv">
+<span class="badge mono">● Completed · Dec 2026</span>
+<h3 style="font-size:clamp(1.35rem,3.2vw,1.8rem);margin-top:12px">Patient Alert Lap Desk &amp; Nurse Alert System</h3>
+<p class="kicker">A food tray that calls the nurse.</p>
+<div class="meta mono">EP 210 Final Design Project · with Vivien Eirigh · Regis University</div>
+<p>In a lot of low-income hospitals, patients lie on basic cots with no call button. If they can't shout, they wait. We designed, built and tested a fully 3D-printed lap desk that holds a food tray and lets a patient reach the nurse with one press. No internet, no wall outlet, and no alarm going off in a shared room.</p>
+<div class="fstats mono">
+<div><b>&lt; 2 s</b><small>press → nurse screen, and back</small></div>
+<div><b>24+ h</b><small>on one battery charge</small></div>
+<div><b>6 kg</b><small>held, no cracks</small></div>
+<div><b>~$219</b><small>in parts</small></div>
+</div>
+
+<div class="sim">
+<div class="panel">
+<h4 class="mono">The desk · try it</h4>
+<div class="desk">
+<div class="ledrow" aria-label="Desk lights"><span class="led r" id="lr"></span><span class="led y" id="ly"></span><span class="led b" id="lb"></span></div>
+<div class="bgrid">
+<button class="pb" data-k="urg" type="button"><i></i>Emergency</button>
+<button class="pb" data-k="rest" type="button"><i></i>Restroom / water</button>
+<button class="pb" data-k="help" type="button"><i></i>Other help</button>
+<button class="pb" data-k="cancel" type="button"><i></i>Cancel</button>
+</div></div>
+<p class="hint">Press a button, then answer it on the nurse screen →</p>
+</div>
+<div class="panel">
+<h4 class="mono">Nurse screen</h4>
+<div class="screen" id="scr" aria-live="polite">
+<div class="sbar mono"><span>Nurse Alerts</span><span class="conn">● Connected</span></div>
+<div class="empty" id="empty">No active alerts. The ward is quiet.</div>
+</div>
+</div>
+</div>
+
+<div class="story">
+<div><b>1 · “I need help”</b>Only that button’s color lights up on the desk.</div>
+<div><b>2 · “I’m coming”</b>Nurse taps Acknowledge. All three lights come on.</div>
+<div><b>3 · “All done”</b>Nurse taps Done. Lights go off, ready for the next call.</div>
+</div>
+
+<ul style="margin-top:18px">
+<li><b>ESP32 brain:</b> reads four sealed push buttons, drives red, yellow and blue LEDs, and sends each request plus the battery level over Wi-Fi (C++ in the Arduino IDE).</li>
+<li><b>Raspberry Pi Zero 2 W server:</b> a Python server pushes every alert to an installable web app on tablets and phones, with a siren for emergencies and a soft chime for everything else.</li>
+<li><b>Own network:</b> the whole system runs on its own local Wi-Fi, so it needs no internet and no hospital IT.</li>
+<li><b>Battery smart:</b> two 18650 cells with a USB-C charger, plus a voltage-divider monitor so nurses see each desk’s battery % on every alert.</li>
+<li><b>Built tough:</b> PETG body printed in interlocking sections, bolted and sealed with silicone, with a raised rim for a 14 × 10 in tray.</li>
+<li><b>Debugged in the real world:</b> beat Windows firewall profiles, campus Wi-Fi device isolation and an Android that refused an IPv4 address on a phone hotspot.</li>
 </ul>
-<div class="tags mono"><span class="tag">ESP32</span><span class="tag">Python</span><span class="tag">Web App</span><span class="tag">Wi-Fi</span><span class="tag">LEDs &amp; Switches</span><span class="tag">Raspberry Pi (planned)</span></div>
+<div class="tags mono"><span class="tag">ESP32</span><span class="tag">C++ / Arduino</span><span class="tag">Python</span><span class="tag">Raspberry Pi Zero 2 W</span><span class="tag">Web App</span><span class="tag">Local Wi-Fi</span><span class="tag">PETG 3D Printing</span><span class="tag">Voltage Divider</span></div>
 </div>
 <div class="g">
-<div class="card rv"><h3>DC &amp; AC Circuit Simulation</h3><div class="meta mono">2025 – Present</div><p>Simulations of DC and AC circuits, including RLC circuits with integrated loads and diode circuits. Analyzed voltage, current, phase shift and impedance to validate designs against theory.</p><div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Diodes</span></div></div>
-<div class="card rv"><h3>The Catenaccio Engine</h3><div class="meta mono">2025 – Present</div><p>Streamlit dashboard that simulates, ranks and evaluates defender stats for eFootball, mathematically modeling tactical mechanics from game data like hitboxes and limb dimensions.</p><div class="tags mono"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Data Modeling</span></div></div>
+<div class="card rv"><h3>DC &amp; AC Circuit Simulation</h3><div class="meta mono">2025 – 2026</div><p>Simulations of DC and AC circuits, including RLC circuits with integrated loads and diode circuits. Analyzed voltage, current, phase shift and impedance to validate designs against theory.</p><div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Diodes</span></div></div>
+<div class="card rv"><h3>The Catenaccio Engine</h3><div class="meta mono">2025 – 2026</div><p>Streamlit dashboard that simulates, ranks and evaluates defender stats for eFootball, mathematically modeling tactical mechanics from game data like hitboxes and limb dimensions.</p><div class="tags mono"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Data Modeling</span></div></div>
 </div>
 </section>
 
 <section id="skills">
-<h2 class="rv"><i class="mono">03</i>Technical Skills</h2><p class="sub rv">Tools I use to build and test.</p>
+<h2 class="rv"><i class="mono">04</i>Technical Skills</h2><p class="sub rv">From the soldering iron to the server.</p>
 <div class="g">
 <div class="card rv"><h3>Languages</h3><div class="tags mono"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span></div></div>
 <div class="card rv"><h3>Software</h3><div class="tags mono"><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">LTspice</span><span class="tag">Git</span><span class="tag">Flask</span><span class="tag">Streamlit</span><span class="tag">Database Design</span><span class="tag">Inventor</span><span class="tag">Fusion</span></div></div>
-<div class="card rv"><h3>Hardware</h3><div class="tags mono"><span class="tag">Precision Soldering</span><span class="tag">Oscilloscope</span><span class="tag">Function Generator</span><span class="tag">Circuit Wiring</span><span class="tag">Teensy 4.1</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Diagnostics</span></div></div>
+<div class="card rv"><h3>Hardware</h3><div class="tags mono"><span class="tag">Precision Soldering</span><span class="tag">Oscilloscope</span><span class="tag">Function Generator</span><span class="tag">Circuit Wiring</span><span class="tag">Teensy 4.1</span><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Raspberry Pi</span><span class="tag">3D Printing</span><span class="tag">Diagnostics</span></div></div>
 </div>
 </section>
 
 <section id="honors">
-<h2 class="rv"><i class="mono">04</i>Education &amp; Honors</h2><p class="sub rv">B.S. Engineering Physics, Mathematics and Computer Science · Regis University · Expected May 2029 · 4.00 GPA</p>
+<h2 class="rv"><i class="mono">05</i>Education &amp; Honors</h2><p class="sub rv">B.S. Engineering Physics, Mathematics and Computer Science · Regis University · Expected May 2029 · 4.00 GPA</p>
 <div class="g">
 <div class="card rv"><h3>Emerging Scholar Award</h3><p>Regis University recognition for a 4.00 GPA and exceptional potential across several STEM disciplines.</p></div>
 <div class="card rv"><h3>Top 0.1% Nationwide</h3><p>Scored 339 out of 400 on UTME 2023, ranking in the top 0.1% of over 1.5 million candidates, with a perfect score in Mathematics.</p></div>
-<div class="card rv"><h3>Putnam Competition</h3><p>Participated in the Putnam Mathematical Competition in 2025 and competing again in 2026.</p></div>
+<div class="card rv"><h3>Putnam Competition</h3><p>Competed in the Putnam Mathematical Competition in 2025 and 2026. 2026 results pending.</p></div>
 <div class="card rv"><h3>SCUDEM 2026</h3><p>Participated in the SCUDEM math modeling challenge in 2026.</p></div>
 <div class="card rv"><h3>APSO Math Competition Winner</h3><p>First place in a regional mathematics tournament, 2018.</p></div>
 <div class="card rv"><h3>HSE Levels 1, 2 &amp; 3</h3><p>IASP &amp; Deeprimex Consulting, Dec 2024. Job hazard analysis, lockout/tagout, confined spaces, emergency response.</p></div>
@@ -170,8 +306,21 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 <p class="meta rv" style="margin-top:18px">Coursework: Programming, Data Structures, Multivariable Calculus, Linear Algebra, Electricity &amp; Magnetism, AC Circuits, Hyperbolic Geometry.</p>
 </section>
 
+<section id="journey">
+<h2 class="rv"><i class="mono">06</i>The Journey So Far</h2><p class="sub rv">Every dot connects.</p>
+<div class="tl">
+<div class="item rv"><div class="yr mono">2018</div><h3>First place, APSO regional math tournament</h3><p>Where the love of hard problems started.</p></div>
+<div class="item rv"><div class="yr mono">2023</div><h3>Top 0.1% of 1.5M+ on the UTME</h3><p>339/400, with a perfect score in Mathematics.</p></div>
+<div class="item rv"><div class="yr mono">Dec 2024</div><h3>HSE Levels 1, 2 &amp; 3</h3><p>Safety training before stepping into the lab.</p></div>
+<div class="item rv"><div class="yr mono">Fall 2025</div><h3>Regis University · NASA Space Grant · Putnam</h3><p>Three majors, a balloon payload and one of the toughest math competitions in North America.</p></div>
+<div class="item rv"><div class="yr mono">Spring 2026</div><h3>Research talk: Motion on a Hyperbolic Plane</h3><p>Plus the SCUDEM math modeling challenge.</p></div>
+<div class="item rv"><div class="yr mono">Dec 2026</div><h3>Finished the Patient Alert Lap Desk</h3><p>A food tray that calls the nurse. Built, tested and demoed.</p></div>
+<div class="item gold rv"><div class="yr mono">2029 → ∞</div><h3>Graduate, then go after the big questions</h3><p>Black holes, dark matter, quantum physics… and a trip to Stockholm.</p></div>
+</div>
+</section>
+
 <section id="activities">
-<h2 class="rv"><i class="mono">05</i>Clubs &amp; Activities</h2><p class="sub rv">Teamwork, competition and life outside the lab.</p>
+<h2 class="rv"><i class="mono">07</i>Clubs &amp; Activities</h2><p class="sub rv">Teamwork, competition and life outside the lab.</p>
 <div class="g">
 <div class="card rv"><h3>Regis Cybersecurity Club</h3><div class="meta mono">2025 – Present</div><p>Member of the club, competing in the Rocky Mountain Collegiate Cyber Defense Competition (RMCCDC).</p></div>
 <div class="card rv"><h3>Regis Soccer Club</h3><div class="meta mono">2025 – Present</div><p>Left winger on the club team, competing in United States College Club Soccer (USCCS).</p><div class="tags mono"><span class="tag">USCCS</span><span class="tag">Left Winger</span></div></div>
@@ -179,7 +328,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 </section>
 
 <section id="nobel">
-<h2 class="rv"><i class="mono">06</i>The Big Dream</h2><p class="sub rv">Where all of this is pointing.</p>
+<h2 class="rv"><i class="mono">08</i>The Big Dream</h2><p class="sub rv">Where all of this is pointing.</p>
 <div class="card nobel rv">
 <h3>🏆 Nobel Prize in Physics</h3>
 <p>My long-term aspiration is to win the Nobel Prize in Physics, by making a discovery that changes how humanity understands the natural world. Every sensor I solder, every simulation I run and every proof I work through is practice toward that goal.</p>
@@ -194,8 +343,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 
 <section id="contact">
 <div class="card contact rv">
-<h2>Let's build something</h2>
-<p class="sub" style="margin-bottom:22px">Open to research, internship and engineering opportunities.</p>
+<h2>Got a hard problem? I’m in.</h2>
+<p class="sub" style="margin-bottom:22px">Open to research, internship and engineering opportunities, especially the ones nobody has figured out yet.</p>
 <p class="mono" style="margin:0 0 18px;font-size:1.05rem"><span id="addr" style="user-select:all">joshuaakerele8@gmail.com</span></p>
 <div class="btns" style="margin-top:0">
 <button class="btn p" id="copy" type="button">Copy my email</button>
@@ -204,16 +353,19 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:50px 0 56px
 </div></div>
 </section>
 </main>
-<footer class="mono">© 2026 Joshua Akerele · Denver, CO</footer>
+<footer class="mono">Designed &amp; built by Joshua Akerele · Denver, CO · © 2026<br><span style="opacity:.7">Next stop: Stockholm.</span></footer>
 
 <script>
 document.documentElement.classList.add('js');
+try{var sv=localStorage.getItem('ja-theme');if(sv)document.documentElement.setAttribute('data-theme',sv)}catch(e){}
+document.getElementById('tg').addEventListener('click',function(){var r=document.documentElement,cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'),nx=cur==='dark'?'light':'dark';r.setAttribute('data-theme',nx);try{localStorage.setItem('ja-theme',nx)}catch(e){}if(window.__setDk)window.__setDk();setIc()});
+function setIc(){var r=document.documentElement,t=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');document.getElementById('tg').textContent=t==='dark'?'☀':'☾'}setIc();
 try{
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 }catch(e){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})}
 setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('on')})},2500);
-var words=['space hardware.','signal-processing software.','physics simulations.','tools for patient care.','tools for a better world.'],w=0,c=0,d=false,t=document.getElementById('typed');
+var words=['space hardware.','nurse-call systems.','signal-processing software.','physics simulations.','tools for a better world.'],w=0,c=0,d=false,t=document.getElementById('typed');
 function tick(){var s=words[w];c+=d?-1:1;t.textContent=s.slice(0,c);var dl=d?35:75;
 if(!d&&c===s.length){d=true;dl=1500}else if(d&&c===0){d=false;w=(w+1)%words.length;dl=300}
 setTimeout(tick,dl)}
@@ -223,13 +375,28 @@ function ok(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy 
 function sel(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl/Cmd+C';}catch(e){}}
 try{navigator.clipboard.writeText(m).then(ok,sel)}catch(e){sel()}});
 
-(function(){var cv=document.getElementById('stars'),x=cv.getContext('2d'),S=[],W,H,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,dk=!matchMedia('(prefers-color-scheme:light)').matches;
+(function(){var cv=document.getElementById('stars'),x=cv.getContext('2d'),S=[],W,H,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,dk=true;function isDk(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':!matchMedia('(prefers-color-scheme:light)').matches}dk=isDk();window.__setDk=function(){dk=isDk();if(rm)dr()};
 function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;S=[];for(var i=0;i<Math.min(140,W*H/9000);i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+.3,p:Math.random()*6.28,s:Math.random()*.02+.005})}
 function dr(){x.clearRect(0,0,W,H);S.forEach(function(s){s.p+=s.s;var a=(.35+.65*Math.abs(Math.sin(s.p)))*(dk?.8:.25);x.fillStyle=dk?'rgba(220,235,255,'+a+')':'rgba(15,23,42,'+a+')';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});if(!rm)requestAnimationFrame(dr)}
 rs();dr();addEventListener('resize',rs);
 var bar=document.getElementById('bar');addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
 document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.card');if(c){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
 try{var ls=document.querySelectorAll('.links a'),no=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section').forEach(function(s){no.observe(s)})}catch(e){}
+})();
+
+(function(){
+var L={r:document.getElementById('lr'),y:document.getElementById('ly'),b:document.getElementById('lb')},scr=document.getElementById('scr'),empty=document.getElementById('empty'),cur=null,t0=0,tick=null;
+if(!scr)return;
+var INFO={urg:{t:'URGENT – Emergency',led:'r',cls:'urg'},rest:{t:'Restroom / water',led:'y',cls:''},help:{t:'Needs assistance',led:'b',cls:''}};
+function lights(on,blink){['r','y','b'].forEach(function(k){L[k].classList.toggle('on',on.indexOf(k)>-1);L[k].classList.toggle('blink',!!blink&&on.indexOf(k)>-1)})}
+function clear(){if(cur&&cur.el)cur.el.remove();cur=null;clearInterval(tick);empty.style.display='';lights([])}
+function render(){var s=Math.floor((Date.now()-t0)/1000),mm=('0'+Math.floor(s/60)).slice(-2),ss=('0'+s%60).slice(-2);var m=cur.el.querySelector('.tm');if(m)m.textContent=mm+':'+ss}
+function newAlert(k){clear();var i=INFO[k];cur={k:k,ack:false};t0=Date.now();empty.style.display='none';
+var el=document.createElement('div');el.className='alert '+i.cls;el.innerHTML='<b>Bed 1 · '+i.t+'</b><small class="mono">waiting <span class="tm">00:00</span> · battery 87%</small><div class="acts"><button class="ack" type="button">Acknowledge</button><button class="done" type="button" disabled>Done</button></div>';
+scr.appendChild(el);cur.el=el;lights([i.led],k==='urg');tick=setInterval(render,1000);
+el.querySelector('.ack').onclick=function(){if(!cur)return;cur.ack=true;this.disabled=true;el.querySelector('.done').disabled=false;el.classList.remove('urg');el.querySelector('small').innerHTML='acknowledged · a nurse is coming';clearInterval(tick);lights(['r','y','b'])};
+el.querySelector('.done').onclick=function(){clear()}}
+document.querySelectorAll('.pb').forEach(function(b){b.addEventListener('click',function(){b.classList.add('press');setTimeout(function(){b.classList.remove('press')},120);var k=b.getAttribute('data-k');if(k==='cancel'){clear();return}newAlert(k)})});
 })();
 </script>
 </body>
